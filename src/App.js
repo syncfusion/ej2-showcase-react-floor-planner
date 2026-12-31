@@ -1644,6 +1644,7 @@ class App extends React.Component {
   }
 render() {
   return (<div>
+     <h1>React Floor Planner</h1>
      <div>
         <div style={{ display: 'none' }}>
           <input type="file" id="fileupload" name="UploadFiles" />
